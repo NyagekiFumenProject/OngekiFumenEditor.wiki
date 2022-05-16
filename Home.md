@@ -1,1 +1,1 @@
-Welcome to the OngekiFumenEditor wiki!
+看看右边
