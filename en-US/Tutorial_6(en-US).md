@@ -1,0 +1,3 @@
+You can drag `Tap` or `Hold Start` to the lane of the editor in the toolbox. If you drag it to a different lane, the Lane ownership of this object will be automatically updated. <br/>
+If you want to add a HoldEnd object, you need to select the HoldStart object and drag the new HoldEnd object to the editor's lane on the object properties tool<br/>
+![1](https://user-images.githubusercontent.com/7549173/155149017-8a4ac15b-5ea2-4f46-8431-9b888816fa38.gif)

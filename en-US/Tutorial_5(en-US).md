@@ -1,0 +1,2 @@
+The object properties tool displays various properties of the selected object(s). You can directly make any modifications to the object on the object properties tool, such as drawing lines, the property Critical of Flick, and the Next objects that generate lines. wait. <br/>
+![1](https://user-images.githubusercontent.com/7549173/155148544-b4105fc1-d3f8-4ef6-9be7-ee8816f5acd8.gif)

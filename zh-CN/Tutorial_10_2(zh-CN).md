@@ -1,7 +1,4 @@
-编辑器支持脚本功能，但是以插件的形式可选提供，如果用户需要脚本功能模块，则需要去[这里](https://github.com/NyagekiFumenProject/OngekiFumenEditorPlugins.EditorScriptExecutor)下载和使用。
-
-## 安装
-从Github Action下载的压缩包，一般来说只需要解压到编辑器程序根目录即可。
+编辑器支持脚本功能
 
 ## 前置知识(不会你别用了)
 * [C# 语法](https://dotnet.microsoft.com/en-us/learn/csharp)

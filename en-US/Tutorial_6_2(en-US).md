@@ -1,0 +1,2 @@
+WallTap/Hold objects are essentially a type of Tap/Hold (but I separated them intentionally), and the consumption method is the same as the previous Tap/Hold.
+![1](https://user-images.githubusercontent.com/7549173/155149803-c18a7ebe-be0b-4842-bbbb-628039a11814.gif)
