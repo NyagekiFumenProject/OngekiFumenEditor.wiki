@@ -10,8 +10,7 @@
 * **[4.2 如何画轨道曲线](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_4_2(zh-CN))**
 * **[4.4. 轨道物件其他选项](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_4_4(zh-CN))**
 * **[5. 物件属性界面](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_5(zh-CN))**
-* **[6. 添加Tap和Hold到轨道上](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_6(zh-CN))**
-* **[6.2 添加Wall物件](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_6_2(zh-CN))**
+* **[6. 添加(Wall)Tap和(Wall)Hold到轨道上](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_6(zh-CN))**
 * **[7. 添加子弹](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_7(zh-CN))**
 * **[8. 预览和播放](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_8(zh-CN))**
 * **[9.如何添加SVG物件，以及SVG物件转换成轨道](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_9(zh-CN))**

@@ -10,8 +10,7 @@
 * **[4.2 How to draw lane with curves](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_4_2(en-US))**
 * **[4.4. Additional options for lanes](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_4_4(en-US))**
 * **[5. Object Properties](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_5(en-US))**
-* **[6. Add Tap and Hold](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_6(en-US))**
-* **[6.2 Add Wall](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_6_2(en-US))**
+* **[6. Add (Wall)Tap and (Wall)Hold](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_6(en-US))**
 * **[7. Add Bell](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_7(en-US))**
 * **[8. Preview](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_8(en-US))**
 * **[9. How to add SVG objects and convert them into lanes](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_9(en-US))**
