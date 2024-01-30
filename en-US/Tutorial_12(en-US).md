@@ -22,6 +22,8 @@
 * `Single selection Tap/Hold object` + `3`: Quickly place the single selection Tap/Hold object on the blue line
 * `Single selection Tap/Hold object` + `4`: Quickly place the single selection Tap/Hold object on the right wall
 ---
+* `Alt` + `mouse wheel` : Quickly adjust BeatSplit
+* `Shift` + `mouse wheel` : Quickly adjust XGridUnitSpace
 * `Alt` + `B` : Turn on/off [Brush Mode](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/14.-%E5%BF%AB%E6%8D%B7%E9% 94%AE&%E4%BE%BF%E6%8D%B7%E6%93%8D%E4%BD%9C#%E7%AC%94%E5%88%B7%E6%A8%A1%E5%BC %8F)
 * `Alt` + `S`: Always display curve control objects
 ---
