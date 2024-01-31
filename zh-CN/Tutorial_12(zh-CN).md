@@ -30,6 +30,8 @@
 * `鼠标中键` + "按住拖动" ： 拖动编辑器画布
 * `鼠标中键` + "按下松开" ： 复位水平位置
 * `单/多选Start/Next物件` + `A` : 快速添加新的Next物件到鼠标对应的位置
+* `单选Hold物件` + `A` : 快速添加新的HoldEnd物件到鼠标对应的位置
+* `单选Next或LaneCurvePathControl物件` + `C` : 快速添加新的LaneCurvePathControl物件到鼠标对应的位置
 
 ## 注释:
 
