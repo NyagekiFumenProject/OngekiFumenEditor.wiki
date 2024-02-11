@@ -1,6 +1,6 @@
 There are currently two methods:
 * [Through third-party tools](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/For-translators#through-third-party-tools)
-* [Manual editing](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/For-translators#Manual%-editing)
+* [Manual editing](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/For-translators#Manual-editing)
 
 ### Through third-party tools
 We use third-party tool [Zeta Resource Editor](https://www.zeta-resource-editor.com/index.html) to manage the. resx files required for the project. For the convenience of management, we have provided corresponding project files in repo. Therefore, you manage and create through the following methods:
