@@ -3,6 +3,15 @@ There are currently two methods:
 * [Manual editing](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/For-translators#Manual%-editing)
 
 ### Through third-party tools
+We use third-party tool [Zeta Resource Editor](https://www.zeta-resource-editor.com/index.html) to manage the. resx files required for the project. For the convenience of management, we have provided corresponding project files in repo. Therefore, you manage and create through the following methods:
+1. Download [Zeta Resource Editor](https://www.zeta-resource-editor.com/index.html) and open it.
+2. Clone entire [OngekiFumenEditor](https://github.com/NyagekiFumenProject/OngekiFumenEditor) repo (and its dependencies).
+![image](https://github.com/NyagekiFumenProject/OngekiFumenEditor/assets/7549173/2d0236fe-7f3d-4893-88f1-543109b3d442)
+
+3. Click `Open project file` and select `OngekiFumenEditor.zreproj`
+4. If you want to find out which texts in a certain language have not been translated, you can click on the column header corresponding to the language 
+![image](https://github.com/NyagekiFumenProject/OngekiFumenEditor/assets/7549173/1c794390-76a0-4476-9be4-9cebef31ab33)
+5. If you want to create a new language, you can follow the steps in the above figure. After the generation is completed, you can translate it according to the above steps
 
 ### Manual editing
 * download these .resx file (or clone entire repo), and then translate them.
