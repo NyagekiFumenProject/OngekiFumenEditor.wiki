@@ -1,3 +1,10 @@
+There are currently two methods:
+* [Through third-party tools](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/For-translators#Manual%20editing)
+* [Manual editing](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/For-translators#Manual%20editing)
+
+### Through third-party tools
+
+### Manual editing
 * download these .resx file (or clone entire repo), and then translate them.
   * [OngekiFumenEditor/Resources.resx](https://raw.githubusercontent.com/NyagekiFumenProject/OngekiFumenEditor/master/OngekiFumenEditor/Properties/Resources.resx)
   * [Gemini/Resources.resx](https://github.com/NyagekiFumenProject/gemini/raw/master/src/Gemini/Properties/Resources.resx)
