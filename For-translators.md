@@ -1,6 +1,6 @@
 There are currently two methods:
-* [Through third-party tools](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/For-translators#Manual%20editing)
-* [Manual editing](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/For-translators#Manual%20editing)
+* [Through third-party tools](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/For-translators#through-third-party-tools)
+* [Manual editing](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/For-translators#Manual%-editing)
 
 ### Through third-party tools
 
