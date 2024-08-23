@@ -1,4 +1,4 @@
-请先选择语言:<br/>
+请先选择语言/Please select language first:<br/>
 
 [![zh-CN](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/cn.png)](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Home(zh‐CN))
 
