@@ -9,8 +9,8 @@
 
 ### 自行编译
 这里可以自己编译出最新最热的代码，也能方便调试软件以及修改功能
-1. 安装VisualStudio2019或者2022
-2. 安装.net5 sdk
+1. 安装VisualStudio2022
+2. 安装.net8 sdk
 3. git clone此项目(也需要递归克隆子模块repo)
 4. 打开OngekiFumenEditor.sln
 5. 编译
