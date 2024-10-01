@@ -10,7 +10,7 @@ It’s not like someone really has the latest Github Action, so they don’t hav
 ### Compile by yourself
 Here you can compile the latest code yourself, and it is also convenient for debugging software and modifying functions.
 1. Install Visual Studio 2019 or 2022
-2. Install .net5 sdk
+2. Install .net8 sdk
 3. git clone this project (you also need to recursively clone the submodule repo)
 4. Open OngekiFumenEditor.sln
 5. Compile
