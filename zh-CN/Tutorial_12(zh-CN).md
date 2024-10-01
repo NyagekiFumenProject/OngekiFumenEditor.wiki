@@ -32,7 +32,7 @@
 * `单/多选Start/Next物件` + `A` : 快速添加新的Next物件到鼠标对应的位置
 * `单选Hold物件` + `A` : 快速添加新的HoldEnd物件到鼠标对应的位置
 * `单选Next或LaneCurvePathControl物件` + `C` : 快速添加新的LaneCurvePathControl物件到鼠标对应的位置
-
+* `单/多选Flick物件` + `F` : 快速改变Flick物件的方向
 ## 注释:
 
 ### 笔刷模式
