@@ -32,7 +32,7 @@
 * `Single/Multiple Select Start/Next Object` + `A`: Quickly add new Next object(s) to the position corresponding to the mouse
 * `Single Select Hold Object` + `A`: Quickly add new HoldEnd object to the position corresponding to the mouse
 * `Single Select Next or LaneCurvePathControl Object` + `A`: Quickly add new LaneCurvePathControl object to the position corresponding to the mouse
-
+* `Single/Multiple Select Flick Object` + `F`: Quickly reverse Flick objects' direction   
 ## Comments:
 
 ### Brush mode
