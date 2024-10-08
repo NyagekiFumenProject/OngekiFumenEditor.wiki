@@ -9,7 +9,8 @@ There are currently two methods:
 ![image](https://github.com/user-attachments/assets/3e4e4099-54e7-4ce5-ad9e-629369ff92a3)
 3. Double click OngekiFumenEditor/Properties/Resources.resx
 4. Seek and translate grids which highlighted
-5. If you want to translate to new language, just create new resource file(.resx) and named like `Resources.<Lang_Code>.resx`
+5. If you want to translate to new language, just create new resource file(.resx) in folder Properties and named like `Resources.<Lang_Code>.resx`
+![image](https://github.com/user-attachments/assets/2edc58c1-b5b5-4067-a306-2ddcf0d0294d)
 
 ### Through third-party tools
 We use third-party tool [Zeta Resource Editor](https://www.zeta-resource-editor.com/index.html) to manage the. resx files required for the project. For the convenience of management, we have provided corresponding project files in repo. Therefore, you manage and create through the following methods:
