@@ -1,6 +1,15 @@
 There are currently two methods:
+* [Visual Studio 2022](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/For-translators#visual-studio-2022-latest-version-need)
 * [Through third-party tools](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/For-translators#through-third-party-tools)
 * [Manual editing](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/For-translators#Manual-editing)
+
+### Visual Studio 2022 (latest version updated need)
+1. Update your Visual Studio 2022 to latest version.
+2. Open .sln file
+![image](https://github.com/user-attachments/assets/3e4e4099-54e7-4ce5-ad9e-629369ff92a3)
+3. Double click OngekiFumenEditor/Properties/Resources.resx
+4. Seek and translate grids which highlighted
+5. If you want to translate to new language, just create new resource file(.resx) and named like `Resources.<Lang_Code>.resx`
 
 ### Through third-party tools
 We use third-party tool [Zeta Resource Editor](https://www.zeta-resource-editor.com/index.html) to manage the. resx files required for the project. For the convenience of management, we have provided corresponding project files in repo. Therefore, you manage and create through the following methods:
