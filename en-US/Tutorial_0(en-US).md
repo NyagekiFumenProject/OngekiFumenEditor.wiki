@@ -1,6 +1,7 @@
 There are currently two ways to obtain this project application:
 * ~~[Release page](https://github.com/MikiraSora/OngekiFumenEditor/releases)~~(not recommended)
 *Compile by yourself
+* [Pre-build for lazy](https://fumen.naominet.live/editor/get) <- Highly recommended
 * GithubAction compilation <- Highly recommended
 
 ### Release page
