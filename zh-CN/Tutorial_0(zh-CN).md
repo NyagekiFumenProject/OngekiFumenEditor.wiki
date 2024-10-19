@@ -1,6 +1,7 @@
 目前有两种方式来获取本项目应用:
 * ~~[Release页面](https://github.com/MikiraSora/OngekiFumenEditor/releases)~~(不推荐)
 * 自行编译
+* [超级懒狗预编译下载](https://nageki-net.com/fumen/editor/get) <- 强烈推荐
 * GithubAction编译 <- 强烈推荐
 
 ### Release页面
