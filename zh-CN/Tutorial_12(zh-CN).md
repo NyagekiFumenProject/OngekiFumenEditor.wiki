@@ -1,3 +1,6 @@
+完整默认快捷键文档（`KeyBindingDefinition` 定义）：
+https://github.com/NyagekiFumenProject/OngekiFumenEditor/blob/master/OngekiFumenEditor/docs/keybinding-definition-reference.md
+
 ## 编辑器
 * `Ctrl` + `Z` : 撤销操作
 * `Ctrl` + `Y` 或 `Ctrl` + `Shift` + `Z`: 恢复操作

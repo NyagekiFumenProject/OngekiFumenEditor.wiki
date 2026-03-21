@@ -1,3 +1,6 @@
+Complete default shortcut reference (`KeyBindingDefinition` only):
+https://github.com/NyagekiFumenProject/OngekiFumenEditor/blob/master/OngekiFumenEditor/docs/keybinding-definition-reference.md
+
 ## Editor
 * `Ctrl` + `Z`: Undo 
 * `Ctrl` + `Y` or `Ctrl` + `Shift` + `Z`: Redo
