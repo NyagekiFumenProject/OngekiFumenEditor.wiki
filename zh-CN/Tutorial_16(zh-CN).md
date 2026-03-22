@@ -59,6 +59,73 @@
 * 如果禁止匿名客户端，没传 `requestedBy` / `clientId` 的请求会直接被拒绝
 * 服务端还会暴露只读的 `skill://...` 资源，供客户端读取内置说明文档
 
+## 如何接入模型客户端使用
+
+如果你想让模型直接操作这个 MCP Server，推荐优先接到支持 MCP 的模型客户端里。以 `Codex` 为例，可以这样配置。
+
+### Codex CLI / IDE Extension
+
+OpenAI 官方文档说明，Codex 在 `CLI` 和 `IDE extension` 中都支持 MCP，且两者共享同一份 MCP 配置。
+
+最简单的方式是在终端执行：
+
+```bash
+codex mcp add ongekiFumenEditor --url http://127.0.0.1:39281/mcp
+```
+
+然后执行：
+
+```bash
+codex mcp list
+```
+
+确认已经加进去了。
+
+注意：
+
+* 如果你的编辑器实际端口不是 `39281`，要把上面的 URL 改成 `MCP` 菜单里复制出来的地址
+* 如果端口被占用，编辑器可能会自动换到别的端口，因此不要硬编码默认端口
+
+### 直接编辑 `config.toml`
+
+也可以手动写到 Codex 配置里。OpenAI 官方文档给出的 MCP 配置文件路径默认是：
+
+* `~/.codex/config.toml`
+
+你可以添加：
+
+```toml
+[mcp_servers.ongekiFumenEditor]
+url = "http://127.0.0.1:39281/mcp"
+```
+
+如果你希望某个项目单独使用，也可以写到项目级的 `.codex/config.toml`。
+
+### 在 Codex 里怎么用
+
+接入完成后，Codex 就可以通过这个 MCP Server 读取当前编辑器状态，或者执行运行时脚本。
+
+推荐用法：
+
+1. 先让 Codex 调 `editor.get_current_summary`
+2. 确认当前打开的是目标谱面
+3. 只读查询优先用 `editor.*`
+4. 真正修改谱面时再调用 `script.compile` 和 `script.run_*`
+
+你也可以在项目的 `AGENTS.md` 里补一句约束，减少模型忘记调用 MCP 的情况，例如：
+
+```md
+如果任务涉及当前运行中的 Ongeki Fumen Editor，请优先使用 `ongekiFumenEditor` MCP server 读取当前编辑器状态；只有在确实需要修改谱面时，才调用 `script.*` 工具。
+```
+
+### Codex 使用这个服务时的注意事项
+
+* 首次调用会弹出授权确认窗口
+* 推荐让 Codex 传 `requestedBy` 和 `clientId`
+* 推荐保留 `requireConfirmation = true`
+* 推荐保留 `wrapUndoTransaction = true`
+* 如果你只想让 Codex 查当前谱面信息，不要一上来就跑 `script.run_*`
+
 ## 首次调用时会发生什么
 
 第一次调用 MCP 工具时，编辑器会弹出确认窗口。
@@ -183,4 +250,6 @@ MCP 运行时脚本不是无约束执行，当前有这些限制：
 
 * [10.2 编写及运行脚本](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_10_2(zh-CN))
 * [13. 数据备份和抢救](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_13(zh-CN))
-
+* OpenAI Codex MCP 文档：
+  * https://developers.openai.com/codex/mcp
+  * https://developers.openai.com/learn/docs-mcp

@@ -55,6 +55,71 @@ Recommended:
 * provide both `requestedBy` and `clientId` when possible
 * if the client supports MCP resources, read `skill://index` first
 
+## How To Connect A Model Client
+
+If you want a model client to use this MCP server directly, the simplest path is to connect it from an MCP-capable coding client. `Codex` is a good example.
+
+### Codex CLI / IDE Extension
+
+OpenAI's official docs state that Codex supports MCP in both the CLI and the IDE extension, and the configuration is shared between them.
+
+The easiest setup is:
+
+```bash
+codex mcp add ongekiFumenEditor --url http://127.0.0.1:39281/mcp
+```
+
+Then verify it:
+
+```bash
+codex mcp list
+```
+
+Notes:
+
+* if your editor is not actually running on port `39281`, replace the URL with the one copied from the editor's `MCP` menu
+* the editor may probe a different port automatically if the configured port is occupied, so do not assume the default port is always correct
+
+### Editing `config.toml` Manually
+
+You can also configure Codex manually. OpenAI's docs describe the default Codex MCP config file as:
+
+* `~/.codex/config.toml`
+
+Add:
+
+```toml
+[mcp_servers.ongekiFumenEditor]
+url = "http://127.0.0.1:39281/mcp"
+```
+
+If you want project-specific behavior, you can also use a project-level `.codex/config.toml`.
+
+### How To Use It From Codex
+
+Once connected, Codex can use this MCP server to read the current editor state or run runtime scripts.
+
+Recommended flow:
+
+1. call `editor.get_current_summary`
+2. confirm the active chart is the intended one
+3. prefer `editor.*` for read-only tasks
+4. use `script.compile` and `script.run_*` only when a mutation is actually needed
+
+You can also add a short rule to your project's `AGENTS.md` so the agent is more likely to use the MCP server consistently, for example:
+
+```md
+If a task involves the currently running Ongeki Fumen Editor instance, use the `ongekiFumenEditor` MCP server first to inspect editor state. Only call `script.*` when a chart mutation is actually needed.
+```
+
+### Practical Notes For Codex
+
+* the first tool call will trigger an authorization dialog in the editor
+* providing `requestedBy` and `clientId` is strongly recommended
+* keeping `requireConfirmation = true` is recommended
+* keeping `wrapUndoTransaction = true` is recommended
+* if you only want chart metadata or counts, avoid starting with `script.run_*`
+
 ## First Authorization Flow
 
 On the first tool call, the editor shows a confirmation dialog.
@@ -162,4 +227,6 @@ These resources are read-only guidance, not a replacement for live editor querie
 
 * [10.2 Write and run scripts](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_10_2(en-US))
 * [13. File backup and rescue](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_13(en-US))
-
+* OpenAI Codex MCP docs:
+  * https://developers.openai.com/codex/mcp
+  * https://developers.openai.com/learn/docs-mcp
