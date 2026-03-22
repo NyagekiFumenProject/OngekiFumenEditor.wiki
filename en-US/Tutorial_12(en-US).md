@@ -36,6 +36,7 @@ https://github.com/NyagekiFumenProject/OngekiFumenEditor/blob/master/OngekiFumen
 * `Single Select Hold Object` + `A`: Quickly add new HoldEnd object to the position corresponding to the mouse
 * `Single Select Next or LaneCurvePathControl Object` + `A`: Quickly add new LaneCurvePathControl object to the position corresponding to the mouse
 * `Single/Multiple Select Flick Object` + `F`: Quickly reverse Flick objects' direction   
+* `Single selected dockable lane node` + `S`: Change dockable lane type
 ## Comments:
 
 ### Brush mode
