@@ -21,3 +21,4 @@
 * **[13. 数据备份和抢救](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_13(zh-CN))**
 * **[14. 如何生成能玩的音鸡谱面](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_14(zh-CN))**
 * **[15. 复制粘贴的逻辑详解](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_15(zh-CN))**
+* **[16. 如何使用 MCP Server](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_16(zh-CN))**

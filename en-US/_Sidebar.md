@@ -21,3 +21,4 @@
 * **[13. File backup and rescue](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_13(en-US))**
 * **[14. How to generate game loadable .ogkr file](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_14(en-US))**
 * **[15. Detailed explanation of copy and paste logic](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_15(en-US))**
+* **[16. How to use the MCP Server](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_16(en-US))**
