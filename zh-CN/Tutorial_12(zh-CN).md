@@ -1,5 +1,5 @@
-完整默认快捷键文档（`KeyBindingDefinition` 定义）：
-https://github.com/NyagekiFumenProject/OngekiFumenEditor/blob/master/OngekiFumenEditor/docs/keybinding-definition-reference.md
+完整默认快捷键定义（以源码为准）：
+https://github.com/NyagekiFumenProject/OngekiFumenEditor/blob/master/OngekiFumenEditor/Modules/FumenVisualEditor/KeyBindingDefinitions.cs
 
 ## 编辑器
 * `Ctrl` + `Z` : 撤销操作
@@ -27,7 +27,7 @@ https://github.com/NyagekiFumenProject/OngekiFumenEditor/blob/master/OngekiFumen
 ---
 * `Alt` + `鼠标滚轮` : 快速调整节拍细分倍率
 * `Shift` + `鼠标滚轮` : 快速调整水平轴单位显示间距
-* `Alt` + `B` : 开启/关闭 [笔刷模式](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/14.-%E5%BF%AB%E6%8D%B7%E9%94%AE&%E4%BE%BF%E6%8D%B7%E6%93%8D%E4%BD%9C#%E7%AC%94%E5%88%B7%E6%A8%A1%E5%BC%8F)
+* `Alt` + `B` : 开启/关闭 [笔刷模式](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_12(zh-CN)#笔刷模式)
 * `Alt` + `S` : 一直显示曲线控制物件
 ---
 * `鼠标中键` + "按住拖动" ： 拖动编辑器画布

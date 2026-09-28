@@ -1,7 +1,7 @@
 目前有两种方式来获取本项目应用:
-* ~~[Release页面](https://github.com/MikiraSora/OngekiFumenEditor/releases)~~(不推荐)
+* ~~[Release页面](https://github.com/NyagekiFumenProject/OngekiFumenEditor/releases)~~(不推荐)
 * 自行编译
-* [超级懒狗预编译下载](https://nageki-net.com/fumen/editor/get) <- 强烈推荐
+* [超级懒狗预编译下载](https://next.nageki-net.com/fumen/editor/get) <- 强烈推荐
 * GithubAction编译 <- 强烈推荐
 
 ### Release页面
@@ -10,8 +10,8 @@
 
 ### 自行编译
 这里可以自己编译出最新最热的代码，也能方便调试软件以及修改功能
-1. 安装VisualStudio2022
-2. 安装.net8 sdk
+1. 安装VisualStudio2022（可选，用于IDE调试）
+2. 安装 .NET SDK（版本要求见仓库根目录 `global.json`；应用目标框架为 `net10.0-windows`）
 3. git clone此项目(也需要递归克隆子模块repo)
 4. 打开OngekiFumenEditor.sln
 5. 编译

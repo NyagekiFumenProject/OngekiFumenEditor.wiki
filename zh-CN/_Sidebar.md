@@ -16,6 +16,7 @@
 * **[9.如何添加SVG物件，以及SVG物件转换成轨道](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_9(zh-CN))**
 * **[10. 加载插件，写个插件](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_10(zh-CN))**
 * **[10.2 编写及运行脚本](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_10_2(zh-CN))**
+* **[10.3 如何调试脚本](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_10_3(zh-CN))**
 * **[11. 音效](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_11(zh-CN))**
 * **[12. 快捷键&便捷操作](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_12(zh-CN))**
 * **[13. 数据备份和抢救](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_13(zh-CN))**

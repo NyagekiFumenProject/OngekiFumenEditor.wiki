@@ -1,7 +1,7 @@
 There are currently two ways to obtain this project application:
-* ~~[Release page](https://github.com/MikiraSora/OngekiFumenEditor/releases)~~(not recommended)
+* ~~[Release page](https://github.com/NyagekiFumenProject/OngekiFumenEditor/releases)~~(not recommended)
 *Compile by yourself
-* [Pre-build for lazy](https://fumen.naominet.live/editor/get) <- Highly recommended
+* [Pre-build for lazy](https://next.nageki-net.com/fumen/editor/get) <- Highly recommended
 * GithubAction compilation <- Highly recommended
 
 ### Release page
@@ -10,8 +10,8 @@ It’s not like someone really has the latest Github Action, so they don’t hav
 
 ### Compile by yourself
 Here you can compile the latest code yourself, and it is also convenient for debugging software and modifying functions.
-1. Install Visual Studio 2019 or 2022
-2. Install .net8 sdk
+1. Install Visual Studio 2022 (optional, for IDE debugging)
+2. Install the .NET SDK (version pinned by `global.json` in the repo root; the app targets `net10.0-windows`)
 3. git clone this project (you also need to recursively clone the submodule repo)
 4. Open OngekiFumenEditor.sln
 5. Compile

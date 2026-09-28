@@ -1,4 +1,4 @@
-本项目使用[MEF](https://docs.microsoft.com/en-us/dotnet/framework/mef/)作为插件框架，然后封装成`IoC`全局类提供给使用者，
+本项目使用[MEF](https://learn.microsoft.com/en-us/dotnet/framework/mef/)作为插件框架，然后封装成`IoC`全局类提供给使用者，
 用户可以通过`IoC.Get()`和`IoC.GetAll()`得到想要的实现去使用。
 
 插件包以文件夹为单位，用户加载插件，需要将此插件包的文件夹塞到编辑器程序根目录的Plugins文件夹内即可。

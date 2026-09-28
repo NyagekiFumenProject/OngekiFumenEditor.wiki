@@ -1,5 +1,5 @@
-Complete default shortcut reference (`KeyBindingDefinition` only):
-https://github.com/NyagekiFumenProject/OngekiFumenEditor/blob/master/OngekiFumenEditor/docs/keybinding-definition-reference.md
+Complete default shortcut definitions (source of truth):
+https://github.com/NyagekiFumenProject/OngekiFumenEditor/blob/master/OngekiFumenEditor/Modules/FumenVisualEditor/KeyBindingDefinitions.cs
 
 ## Editor
 * `Ctrl` + `Z`: Undo 
@@ -27,7 +27,7 @@ https://github.com/NyagekiFumenProject/OngekiFumenEditor/blob/master/OngekiFumen
 ---
 * `Alt` + `mouse wheel` : Quickly adjust BeatSplit
 * `Shift` + `mouse wheel` : Quickly adjust XGridUnitSpace
-* `Alt` + `B` : Turn on/off [Brush Mode](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/14.-%E5%BF%AB%E6%8D%B7%E9% 94%AE&%E4%BE%BF%E6%8D%B7%E6%93%8D%E4%BD%9C#%E7%AC%94%E5%88%B7%E6%A8%A1%E5%BC %8F)
+* `Alt` + `B` : Turn on/off [Brush Mode](https://github.com/NyagekiFumenProject/OngekiFumenEditor/wiki/Tutorial_12(en-US)#brush-mode)
 * `Alt` + `S`: Always display curve control objects
 ---
 * `Middle mouse button` + "Hold&Drag": Drag the editor canvas

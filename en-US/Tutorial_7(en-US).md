@@ -1,3 +1,3 @@
 First, you need to open the bullet pallete list tool, then create a new bullet pallete, specify the attributes of the template, and then drag the template item to the right of the editor. <br/>
 ![1](https://user-images.githubusercontent.com/7549173/155150680-21d17da1-9299-428b-8e41-89defedf8ba2.gif)<br/>
-For attribute comments, please refer to [BPL command](https://github.com/MikiraSora/OngekiFumianDiscription/blob/master/ongeki.md#bplbullet-pallete-list)
+For attribute comments, please refer to [BPL command](https://github.com/MikiraSora/OngekiFumianDescription/blob/master/ongeki.md#bplbullet-pallete-list)
